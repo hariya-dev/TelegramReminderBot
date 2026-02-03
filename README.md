@@ -222,7 +222,7 @@ MIT License
 
 ## 👤 Tác giả
 
-VibleCoding
+Trần Đức Hải
 
 ## 🤝 Đóng góp
 
